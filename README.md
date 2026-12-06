@@ -20,10 +20,6 @@ I treat **the frontend as a systems problem**: architecture, build performance, 
 - Backend services and distributed systems in Go
 - AI agents and developer workflow automation in Rust
 
-## Education
-
-B.A. Computer Science and Linguistics, **UCLA**
-
 ## Projects
 
 **[Tripwire](https://github.com/miravuong/tripwire)** · Go, GitHub Actions, Kubernetes, AWS IAM
